@@ -1,8 +1,10 @@
 ## How to find your place
 
 Basically we use issues to organize jobs and problems,
-The catagories are in the pinned issues.
+**The catagories are in the pinned issues.**
 
+View the pirority of the issue and see if you can help.
+**Ask for assign if you have no rights to do this yourself.**
 
 ## Knowledge requirement
 
