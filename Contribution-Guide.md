@@ -17,13 +17,18 @@ But since we use Rust most in this repo, you can hardly get rid of it.
 ### Programming language
 
 Grammar acknowledgement of Rust
+
 - If you use AI programming tools like Copilot or ChatGPT
   things will get easier
 - You need to know the basic usage of error handling, interface, struct, option in Rust
 - You need to know Rust's mod structing
 - Codes need to pass compile
 
+If you are not familiar with Rust, a zh-CN post is recommanded [Learn Rust with a glance](https://slhmy.github.io/p/learn-rust-with-a-glance/).
+Otherwise we suggest referencing some offical docs, Rust is safe and 'easy', so don't give yourself too much pressure.
+
 Other perfered lanuage
+
 - Single txt programming on other language (including Python, JavaScript, Golang, Bash etc.)
   Require you to know how to compile or run by interpreter
 - C/C++ linux system level usage are perfered because we have similiar requirements in Rust
